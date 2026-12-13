@@ -1,0 +1,57 @@
+/* components/NoteCard.css */
+
+.note-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.2s;
+}
+
+.note-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.note-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.note-content {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-light);
+  margin-bottom: 18px;
+  /* Limite le texte à 3 lignes */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.note-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-date {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.note-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.note-actions .btn-edit {
+  text-decoration: none;
+}

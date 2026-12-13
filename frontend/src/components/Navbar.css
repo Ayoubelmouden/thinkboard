@@ -1,0 +1,69 @@
+/* components/Navbar.css */
+
+.navbar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.logo-icon {
+  width: 34px;
+  height: 34px;
+  background: var(--primary);
+  color: var(--white);
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-text {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-link {
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+  color: var(--text-light);
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--text);
+}
+
+/* NavLink ajoute automatiquement la classe "active" */
+.nav-link.active {
+  background: #e0e7ff;
+  color: var(--primary-dark);
+}
+
+.nav-actions .btn-primary {
+  text-decoration: none;
+}

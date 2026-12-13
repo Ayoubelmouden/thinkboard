@@ -1,0 +1,118 @@
+/* styles/global.css : variables, base, boutons, messages */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+/* ---------- Variables ---------- */
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #4338ca;
+  --primary-light: #eef2ff;
+  --danger: #e11d48;
+  --danger-light: #fff1f2;
+  --text: #111827;
+  --text-light: #6b7280;
+  --border: #e5e7eb;
+  --bg: #f8f9fc;
+  --white: #ffffff;
+}
+
+/* ---------- Base ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-dark);
+}
+
+.btn-edit {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.btn-edit:hover {
+  background: #e0e7ff;
+}
+
+.btn-delete {
+  background: var(--white);
+  color: var(--danger);
+  border-color: #fecdd3;
+}
+
+.btn-delete:hover {
+  background: var(--danger-light);
+}
+
+.btn-cancel {
+  background: var(--white);
+  color: var(--text);
+  border-color: var(--border);
+  padding: 10px 18px;
+  font-size: 13px;
+  border-radius: 999px;
+}
+
+.btn-cancel:hover {
+  background: var(--bg);
+}
+
+/* ---------- Messages (chargement, erreur, vide) ---------- */
+.message {
+  text-align: center;
+  color: var(--text-light);
+  padding: 60px 0;
+  font-size: 14px;
+}
+
+.message.error {
+  color: var(--danger);
+}
